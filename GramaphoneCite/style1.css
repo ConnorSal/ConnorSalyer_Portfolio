@@ -1,0 +1,399 @@
+*
+{
+    transition:2s;
+}
+
+body
+{
+    margin:0px;
+  	background: linear-gradient(to bottom, #1e3a29, #080f0b);
+	height:100vh;
+
+}
+
+h1
+{
+    text-align: center;
+    color:#eeffcc;
+
+    font-size:64px;
+    font-family:cursive;
+
+    margin:0px;
+}
+
+h2
+{
+    color:#112318;
+    margin:0px;
+
+    font-family:cursive;
+}
+
+p
+{
+    color:#112318;
+
+    font-size:18px;
+    font-family:cursive;
+}
+
+#overlay
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.03) 3px,
+            rgba(255, 255, 255, 0.03) 10px,
+            rgba(0, 0, 0, 0.2) 15px
+    ),
+    radial-gradient(ellipse at center, transparent 10%, rgba(0,0,0,0.55) 100%);
+    mix-blend-mode: overlay;
+
+    z-index: 10;
+
+    animation:flicker 0.2s infinite, roll 8s infinite;
+
+}
+
+
+#wrapper
+{
+    margin-left:auto;
+    margin-right:auto;
+
+    width:100%;                         /* CHANGED: was 500px */
+    
+}
+
+#banner 
+{
+    top: -10px;
+    left: 60px;
+    padding: 0px 10px;
+    font-family: futura;
+    font-size: 40px;
+}
+
+#content 
+{
+    justify-self:center ;
+
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    border-radius: 50px;
+    width: 100%;
+    height: auto;
+    position: relative;    
+}
+#content2
+{
+    position:relative;
+    width: min(550px, 90vw);
+    aspect-ratio: 550 / 620;   
+    container-type: inline-size; 
+
+    margin-left:auto;
+    margin-right:auto;
+}
+
+
+#b1 
+{
+    position: absolute;
+    top: 7.27cqw;
+    left: 3.64cqw;
+    animation-name: key1;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+    height:61.82cqw;
+    z-index: 1;
+}
+
+#b2 
+{
+    position: absolute;
+    top: 32.73cqw;
+    left: 36.36cqw;
+    animation-name: key2;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+    height:32.73cqw;
+}
+
+#b3 
+{
+    position: absolute;
+    top: 58.18cqw;
+    left: 9.09cqw;
+    animation-name: key3;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+    height:54.55cqw;
+}
+
+#b4 
+{
+    position: absolute;
+    top: 58.18cqw;
+    left: 18.18cqw;
+    animation-name: key4;
+    animation-play-state: running;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+
+    height:23.64cqw;
+}
+
+#b5
+{
+    position: absolute;
+    top: 61.82cqw;
+    left:60cqw;
+    animation-name: key5;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+    height:16.36cqw;
+}
+
+#b6
+{
+    position: absolute;
+    top: 77.27cqw;
+    left: 65.45cqw;
+    animation-name: key6;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+    height:12.73cqw;
+
+    perspective: 600px;
+
+}
+
+
+
+.f1 
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+    left: -90.91cqw;
+
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+.f2
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+    top: 0cqw;
+    left: 54.55cqw;
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+.f3
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+
+    top:72.73cqw;
+    left:-72.73cqw;
+
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+.f4
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+    top: 18.18cqw;
+    left: 54.55cqw;
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+.f5
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+    top: 36.36cqw;
+    left: 81.82cqw;
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+.f6
+{
+    position: absolute;
+    width: 65.45cqw;
+    height: 29.09cqw;
+    top: 72.73cqw;
+    left: 96.36cqw;
+    box-shadow:10px 10px #040c06; 
+    background-color: #eeffcc;
+    padding: 20px;
+    display: none;
+    font-family: futura;
+    font-size: 20px;
+
+    z-index:12;
+}
+
+@media (max-width: 1599px)
+{
+    #content2
+    {
+        margin-bottom: 260px;
+    }
+
+    .f1, .f2, .f3, .f4, .f5, .f6
+    {
+        top: calc(100% + 20px);
+        left: 0px;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+}
+
+@keyframes key1 
+{
+    0% {transform: scale(1.0);}
+    5% {transform: scale(1.1);}
+    15% {transform: scale(1.0);}
+    20% {transform: scale(1.1);}
+    30% {transform: scale(1.0);}
+    50% {transform: scale(1.0);}
+    55% {transform: scale(1.1);}
+    65% {transform: scale(1.0);}
+    70% {transform: scale(1.1);}
+    80% {transform: scale(1.0);}
+}
+
+@keyframes key2 
+{
+    0% {transform: translateY(0px);}
+    10% {transform: translateY(-10px);}
+    20% {transform: translateY(0px);}
+    30% {transform: translateY(-10px);}
+    40% {transform: translateY(0px);}
+    50% {transform: translateY(-10px);}
+    60% {transform: translateY(0px);}
+    70% {transform: translateY(-10px);}
+    80% {transform: translateY(0px);}
+    90% {transform: translateY(-10px);}
+    100% {transform: translateY(0px);}
+
+}
+
+@keyframes key3 
+{
+    0% {transform: rotate(0deg);}
+    20% {transform: rotate(0deg);}
+    40% {transform: rotate(1deg);}
+    60% {transform: rotate(0deg);}
+    80% {transform: rotate(-1deg);}
+}
+
+@keyframes key4 
+{
+    0% {transform: scale(1.0);}
+    10% {transform: scale(1.05);}
+    20% {transform: scale(1.0);}
+    30% {transform: scale(1.05);}
+    40% {transform: scale(1.0);}
+    50% {transform: scale(1.05);}
+    60% {transform: scale(1.0);}
+    70% {transform: scale(1.05);}
+    80% {transform: scale(1.0);}
+    90% {transform: scale(1.05);}
+    100% {transform: scale(1.0);}
+}
+
+@keyframes key5 
+{
+    0% {transform: scale(1);}
+    50% {transform: scale(1);}
+    60% {transform: scale(1.5);}
+    70% {transform: scale(1);}
+}
+
+@keyframes key6
+{
+    0% {transform: scale(1.0);}
+    20% {transform: scale(1.2);}
+    40% {transform: scale(1.0);}
+    60% {transform: scale(1.2);}
+    80% {transform: scale(1.0);}
+    100% {transform: scale(1.0);}
+}
+
+
+
+@keyframes flicker
+{
+    0%   { opacity: 0.95; }
+    20%  { opacity: 0.83; }
+    40%  { opacity: 1; }
+    60%  { opacity: 0.9; }
+    80%  { opacity: 0.97; }
+    100% { opacity: 0.88; }
+}
+
+@keyframes roll 
+{
+    from { background-position: 0 0; }
+    to   { background-position: 0 12px; }
+}

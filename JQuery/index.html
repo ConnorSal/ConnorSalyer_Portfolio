@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<title>ACTIVITY BOARD</title>
+				<link href="stylesheet.css" rel="stylesheet" type="text/css" />
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"> </script>
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1/jquery-ui.min.js"> </script>
+		</head>
+	
+<body>
+
+	<div class="overlay"></div>
+
+	<div id="container">
+
+		<div id="panel1">
+				<div id="ball"></div>
+		</div>
+
+		<div id="panel2">	
+				<div class="slide"></div>
+		</div>
+			
+		<div id="panel3">
+				<img src = "img//CSGOBomb.png" id="bomb" />
+		</div>
+
+		<div id="panel4">	
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+			<span class="candy" ></span><span class="candy" ></span>
+		</div>
+			
+		<div id="panel5">
+			
+			<img src="img/NeonRiderAK.png" id="AK" />
+			
+			<div id="pull"></div>
+		</div>
+
+		<div id="panel6">
+			<div class="idkbro"></div>
+		</div>
+	</div>	
+	<script>
+
+		$('#ball').click(function() {
+		$(this).effect("bounce", {times: 4}, 1500);
+			});
+			
+			
+	$('.slide').click(function() {
+		$(this).toggleClass("slidedown", 5000);
+			});	
+			
+	$('#bomb').click(function() {
+		$(this).effect("explode", 2000);	
+			});
+			
+	$('span').hover(function() {
+		$(this).effect("pulsate", {times: 3}, 500);
+			});
+			
+	
+	$('.candy').hover(function() {
+	var hexCode='#'+Math.floor(Math.random()*16777215).toString(16);
+		$(this).css("background-color" , hexCode);
+		});
+			
+	$('.candy').click(function() {
+		$(this).toggleClass("shrink", 500);
+		});
+				
+	$('#pull').click(function() {
+		$('#AK').slideToggle('slow');
+		});
+
+		
+	$('.idkbro').click(function() {
+	$(this).toggle( "highlight" );
+	});
+			
+        
+		
+		
+
+
+	</script>	
+	</body>
+
+
+	</html>
+	
+	

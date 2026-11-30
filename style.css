@@ -12,7 +12,7 @@ body
 
     font-family:Verdana, Geneva, Tahoma, sans-serif;
 
-    background-image: radial-gradient(circle at center, #040416, #211e20);
+    background-image: radial-gradient(circle at center, #050505, #202020);
 }
 
 h1
@@ -24,11 +24,13 @@ h1
 h2
 {
     color:#e9efec;
-    background-color:#555568;
+    background-color:#222;
     margin-top:0;
+
     text-align:center;
     font-size:64px;
 
+    height:90px;    
     width: 100vw;
     margin-left: calc(50% - 50vw);
 
@@ -138,7 +140,7 @@ p
     padding-bottom:50px;
 
     color:white;
-    background-color:#555568;
+    background-color:#333;
     z-index: 2;
 
     padding-left:100px;
@@ -146,13 +148,13 @@ p
 }
 #abouth2
 {
-    background-color:#555568; /* need to match the about background color */
+    background-color:#333; /* need to match the about background color */
     margin-bottom:0px;
 }
 #abouth3
 {
     margin-top:0px;
-    background-color:#555568; /* need to match the about background color */
+    background-color:#333; /* need to match the about background color */
 
     font-size:24px;
 }

@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "FINALGambleSite",
+			"path": "../Salyer_AIProject/FINALGambleSite"
+		},
+		{
+			"name": "ConnorSalyer_Portfolio",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ConnorSalyer_Portfolio"
+	}
+}

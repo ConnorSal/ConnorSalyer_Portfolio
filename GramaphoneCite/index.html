@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Gramaphone </title>
+<link rel="stylesheet" href="style.css" media="screen and (max-width: 1920px)">
+<link rel="stylesheet" href="style1.css" media="screen and (max-width: 720px)">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1/jquery-ui.min.js"></script>
+</head>
+
+<body>
+
+<div id="overlay"></div>
+
+<div id="wrapper">
+<div id="banner">
+<h1>Gramaphone</h1>
+</div>
+
+<div id="content">
+
+<div id="content2">
+
+<img src="img/Gramaphone(Head).png" id="b1">
+<audio id="sound1"><source src="audio/Georgia.mp3" type="audio/mp3"></audio>
+
+<img src="img/Gramaphone(Pipe).png" id="b2">
+<audio id="sound2"><source src="audio/GeorgiaMuffled.mp3" type="audio/mp3"></audio>
+
+<img src="img/Gramaphone(Body).png" id="b3">
+<audio id="sound3"><source src="audio/SpringSound.mp3" type="audio/mp3"></audio>
+
+<img src="img/Disc.png" id="b4">
+<audio id="sound4"><source src="audio/DiscSound.mp3" type="audio/mp3"></audio>
+
+<img src="img/Needle.png" id="b5">
+<audio id="sound5"><source src="audio/NeedleSound.mp3" type="audio/mp3"></audio>
+
+<img src="img/Krank.png" id="b6">
+<audio id="sound6"><source src="audio/CrankSound.mp3" type="audio/mp3"></audio>
+
+
+
+<div class="f1">
+<h2> Horn </h2>
+<p> The Horn's expanding shape allows the tiny vibrations from the needle to move much further in the air, amplifying the sound with no electricity. </p>
+</div>
+
+<div class="f2">
+<h2> Tone Arm </h2>
+<p> To allow the sound to get from the needle to the horrn, it must go through the tone arm. </p>
+</div>
+
+<div class="f3">
+<h2> Chassis </h2>
+<p> The Chassis is the main body of the Gramaphone and houses a spring whose released tension rotates the record. </p>
+</div>
+
+<div class="f4">
+<h2> Record </h2>
+<p> Sound is stored in the form of tiny grooves on the surface of the record, where it can be vibrated to produce the stored sound.</p>
+</div>
+
+<div class="f5">
+<h2> Needle </h2>
+<p> The needle vibrates against the walls of the grooves of the record to create sound, which later gets amplified. </p>
+</div>
+
+<div class="f6">
+<h2> Crank </h2>
+<p> In order for the record to spin at a constant speed, the crank must be turned to wind up a spring. </p>
+</div>
+
+</div> <!-- Closing Content2 div here -->
+
+</div>
+</div> 
+
+<script>
+$('#b1').click(function() 
+{
+		$('.f1').show();
+		$('.f2').hide();
+		$('.f3').hide();
+		$('.f4').hide();
+		$('.f5').hide();
+		$('.f6').hide();
+	$('#sound1').trigger("play");
+	$('#sound2').trigger("pause").prop("currentTime", 0);
+	$('#sound3').trigger("pause").prop("currentTime",0);
+	$('#sound4').trigger("pause").prop("currentTime",0);
+	$( '#sound5').trigger("pause") .prop("currentTime", 0);
+	$('#sound6').trigger("pause").prop("currentTime", 0);
+
+	this
+});
+
+$('#b2').click(function() 
+{
+		$('.f2').show();
+		$('.f1') .hide();
+		$('.f3').hide();
+		$('.f4').hide();
+		$('.f5').hide();
+		$('.f6').hide();
+	$('#sound2').trigger("play");
+	$('#sound1').trigger("pause").prop("currentTime",0);
+	$('#sound3').trigger("pause").prop("currentTime",0);
+	$( '#sound4').trigger("pause").prop("currentTime",0);
+	$('#sound5').trigger("pause").prop("currentTime", 0);
+	$('#sound6').trigger("pause").prop("currentTime", 0);
+});
+
+$('#b3').click(function() 
+{
+		$('.f3'). show();
+		$('.f2').hide();
+		$('.f1').hide();
+		$('.f4').hide();
+		$('.f5').hide();
+		$('.f6').hide();
+	$('#sound3').trigger("play");
+	$('#sound1').trigger("pause").prop("currentTime",0);
+	$('#sound2').trigger("pause").prop("currentTime",0);
+	$('#sound4').trigger("pause").prop("currentTime", 0);
+	$('#sound5').trigger("pause").prop("currentTime",0);
+	$('#sound6').trigger("pause").prop("currentTime", 0);
+});
+
+$('#b4').click(function() 
+{
+		$('.f4'). show();
+		$('.f2').hide();
+		$('.f3').hide();
+		$('.f1').hide();
+		$('.f5').hide();
+		$('.f6').hide();
+	$('#sound4').trigger("play");
+	$('#sound1').trigger("pause").prop("currentTime",0);
+	$('#sound2').trigger("pause").prop("currentTime",0);
+	$('#sound3').trigger("pause").prop("currentTime", 0);
+	$('#sound5'). trigger("pause").prop("currentTime", 0);
+	$('#sound6').trigger("pause").prop("currentTime", 0);
+});
+
+$('#b5').click(function() 
+{
+		$('.f5').show();
+		$('.f2').hide();
+		$('.f3').hide();
+		$('.f4').hide();
+		$('.f1').hide();
+		$('.f6').hide();
+	$('#sound5').trigger("play");
+	$('#sound1').trigger("pause").prop("currentTime",0);
+	$( '#sound2').trigger("pause").prop("currentTime", 0);
+	$('#sound3').trigger("pause").prop("currentTime",0);
+	$('#sound4').trigger("pause").prop("currentTime", 0);
+	$('#sound6').trigger("pause").prop("currentTime", 0);
+});
+
+$('#b6').click(function() 
+{
+		$('.f6').show();
+		$('.f5').hide();
+		$('.f2').hide();
+		$('.f3').hide();
+		$('.f4').hide();
+		$('.f1').hide();
+	$('#sound6').trigger("play");
+	$('#sound1').trigger("pause").prop("currentTime",0);
+	$( '#sound2').trigger("pause").prop("currentTime", 0);
+	$('#sound3').trigger("pause").prop("currentTime",0);
+	$('#sound4').trigger("pause").prop("currentTime", 0);
+	$('#sound5').trigger("pause").prop("currentTime", 0);
+
+});
+
+</script>
+
+</body>
+</html>
