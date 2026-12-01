@@ -30,7 +30,7 @@
         <p class="section-label">Case Study · Solo Project</p>
         <h1>SteamSmith</h1>
         <p class="cs-summary">
-            A first-person crafting sim built solo in Unity, with diegetic crafting, inventory, dialogue, and a
+            A first person crafting sim built solo in Unity, with diegetic crafting, inventory, dialogue, and a
             state machine driven tutorial. I use it as a testbed for gameplay architecture, decoupled systems,
             composable components and tools that keep the project easy to change.
         </p>
@@ -39,9 +39,12 @@
             <div><dt>Role</dt><dd>Solo developer</dd></div>
             <div><dt>Engine</dt><dd>Unity · URP</dd></div>
             <div><dt>Language</dt><dd>C#</dd></div>
-            <div><dt>Timeline</dt><dd>Dec 2025 – present</dd></div>
+            <div><dt>Timeline</dt><dd>Dec 2025 – September 2026</dd></div>
             <div><dt>Platform</dt><dd>PC</dd></div>
         </dl>
+
+        <a href="https://connordev1.itch.io/steamsmith" id="playlink"> Play Here </a>
+
     </header>
 
     <div class="cs-media">
@@ -65,7 +68,7 @@
                 <dt>Problem</dt>
                 <dd>Root motion and the NavMeshAgent fought over the transform, which caused sliding and drift.</dd>
                 <dt>Decision</dt>
-                <dd>I made movement <strong>agent-authoritative</strong>: the NavMeshAgent owns position, and animation is cosmetic. A blend-tree <code>Speed</code> parameter is driven from <code>agent.desiredVelocity</code>.</dd>
+                <dd>I made movement <strong>"agent authoritative"</strong>: the NavMeshAgent controls the position, and animation is cosmetic. A blend tree <code>Speed</code> parameter is driven from <code>agent.desiredVelocity</code>.</dd>
                 <dt>Result</dt>
                 <dd>Pathing stays predictable, animation stays in sync, and I can add new behaviours as new components without touching locomotion.</dd>
             </dl>
